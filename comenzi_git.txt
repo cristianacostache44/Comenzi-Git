@@ -1,5 +1,29 @@
+### Setari globale - 1 data per cont/calculator
+
+# Citirea emailului aferent contului
+git config --global user.email
+
+# Setarea emailului aferent contului
+git config --global user.email "nouemail@gmail.com" 
+
+# Citirea emailului aferent contului per proiect curent
+git config user.email
+
+# Setarea emailului aferent contului per proiect curent
+git config user.email "nouemail@gmail.com" 
+
+
+## Setarea numelui branch-ului principal
+git config --global init.defaultBranch "main"
+
+## Setarea numelui branch-ului principal per proiect
+git config init.defaultBranch "main"
+
+
 ## Initializare proiect de pe local
 git init 
 
 ## Descarcare de pe server -> inlocuire URL
 git clone https://github.com/username/projectname
+
+
