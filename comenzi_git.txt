@@ -1,0 +1,5 @@
+## Initializare proiect de pe local
+git init 
+
+## Descarcare de pe server -> inlocuire URL
+git clone https://github.com/username/projectname
